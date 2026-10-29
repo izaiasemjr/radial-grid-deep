@@ -1,0 +1,27 @@
+{
+  "name": "bosphorus-neutrals-four-cnn3",
+  "dataset": "data/results/BOSPHORUS/experiments/bosphorus-neutrals-sparse15-reused/feature_images/dataset.npz",
+  "output_root": "data/results/BOSPHORUS/experiments/bosphorus-neutrals-four-cnn3",
+  "protocol": {
+    "required_samples": [0, 1, 2, 3],
+    "train_samples": [0, 1],
+    "validation_samples": [2],
+    "test_samples": [3],
+    "expected_subjects": 58
+  },
+  "model": {"channels": [16, 32], "pooled_shape": [7, 3], "hidden": 64, "dropout": 0.25},
+  "training": {
+    "seeds": [17, 29, 43, 71, 101],
+    "epochs": 400,
+    "batch_size": 16,
+    "learning_rate": 0.001,
+    "weight_decay": 0.001,
+    "patience": 60,
+    "min_delta": 0.0001,
+    "scheduler_patience": 15,
+    "scheduler_factor": 0.5,
+    "minimum_learning_rate": 0.00001,
+    "device": "cpu",
+    "threads": 2
+  }
+}

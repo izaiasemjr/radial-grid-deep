@@ -1,0 +1,106 @@
+{
+  "source": "../master-ufc",
+  "description": "Snapshot das etapas cl\u00e1ssicas; adapta\u00e7\u00f5es locais identific\u00e1veis pelos hashes originais. Nenhum dado ou build copiado.",
+  "files": [
+    {
+      "path": "src/crop/CMakeLists.txt",
+      "source_sha256": "a3a83fdeb92585bdf48a329eca92d354c0478d715badc79d6366f9b7bea4249d"
+    },
+    {
+      "path": "src/crop/crop.cpp",
+      "source_sha256": "b240081f76e2b08df5d2bec178c126b54c3ddf55046262af5f86122187a581ec"
+    },
+    {
+      "path": "src/crop/crop_nine-keypoints.cpp",
+      "source_sha256": "3cce7e5e6e9775d24f7704623c901ffeffcc74aaf0f967bd1641d156926efc4d"
+    },
+    {
+      "path": "src/crop/include/functions.hpp",
+      "source_sha256": "cc9d677379b16a444f4ecb8cdfcdd235190252026b267051fbaa2ce9fd99d587"
+    },
+    {
+      "path": "src/crop/run_crop.py",
+      "source_sha256": "c0ceae56dc9c1289d1f55d2a661b1e66f6bc9e46c5cb55213db58e794f94b6be"
+    },
+    {
+      "path": "src/crop/src/functions.cpp",
+      "source_sha256": "92038167ef601c5b3abd41236c524c0c3751033dfd0d0e8d3366e6efc30407ea"
+    },
+    {
+      "path": "src/feature_extraction/CMakeLists.txt",
+      "source_sha256": "dc4e4e7cbbbb24cacb3e362d1fc77919919221ae17abf0b986ab592eebe7dc8d"
+    },
+    {
+      "path": "src/feature_extraction/feature_extraction.cpp",
+      "source_sha256": "132d6c414c178e61816793f314c2aca49d46a713d2724b17576fbc4521f3b1c4"
+    },
+    {
+      "path": "src/feature_extraction/run_feature_extraction.py",
+      "source_sha256": "77891590c00c0c0466de749cf42c83d5e6d0ad215c261d0bd8eeee14dccabab3"
+    },
+    {
+      "path": "src/keypoints/radial_grid/CMakeLists.txt",
+      "source_sha256": "5064fefa653939fa349ef54658355170192766acbe81b19c0bec540e0f7f68b2"
+    },
+    {
+      "path": "src/keypoints/radial_grid/include/functions.hpp",
+      "source_sha256": "f04b3ff550da74d8f17d5dcb06b1a323dab80519f95e024427c8284775a3917a"
+    },
+    {
+      "path": "src/keypoints/radial_grid/keypoints_dists.cpp",
+      "source_sha256": "803f794d3750e572bd0c664ff1f024085d88b8580e10e46ae85aa9c02b83cb40"
+    },
+    {
+      "path": "src/keypoints/radial_grid/src/functions.cpp",
+      "source_sha256": "00d6c6a26009381f63fb3db47553021b8ecda9e83da51d3ccc383a33e848f157"
+    },
+    {
+      "path": "src/keypoints/run_keypoints.py",
+      "source_sha256": "9c7d6ac9f10d662177f1bf016f817ee0b0f97edc04c9056a86296c80391e6fac"
+    },
+    {
+      "path": "src/pipeline/config.py",
+      "source_sha256": "837d74942a3cccb12ea6cff39c4d088223db11d73f719b65f636cd7a5de3fd89"
+    },
+    {
+      "path": "src/pipeline/run.py",
+      "source_sha256": "5b165fb76180bfb7ff0befb91a6278c7bd1a1d7eea3ac633c7ae8858632eabb6"
+    },
+    {
+      "path": "src/preprocessing/preprocess.py",
+      "source_sha256": "f7cd4f488e345102fa8f17ce90d9dbb4f05e77784b9068188d8ea6dc36beb95d"
+    },
+    {
+      "path": "src/registration/bosphorus_reference_mask.py",
+      "source_sha256": "cf4578c622e54992c3f64b335d3a3140c18ccac66762ed62f4dcae96b7720641"
+    },
+    {
+      "path": "src/registration/cp_icp/CMakeLists.txt",
+      "source_sha256": "c2057564e1c88688916f7f1cf93cbee43dc8501abdfd11e253f076a618ecebe2"
+    },
+    {
+      "path": "src/registration/cp_icp/include/izaias_functions.hpp",
+      "source_sha256": "824065ec4c7bdd309e6511ba13476a3960b571eeedc3cf77dfcbfa6ce0c50c05"
+    },
+    {
+      "path": "src/registration/cp_icp/main.cpp",
+      "source_sha256": "0403b93dca27d38b76f3b1490ba2a136ad3d4bb72cd4db75eacef1755086cd44"
+    },
+    {
+      "path": "src/registration/cp_icp/src/izaias_functions.cpp",
+      "source_sha256": "35089ca48241c47606687b8dcf5739b7a0e4d4e41c5edcba3731c01d09123cf7"
+    },
+    {
+      "path": "src/registration/policy.py",
+      "source_sha256": "7cceb8a76f037f6c93ae92ca882cd493d9a4771d402311df3d7c5007e6d8e3e8"
+    },
+    {
+      "path": "src/registration/run_registration.py",
+      "source_sha256": "0f26a7e76ea118f59121c9cc3274b20e0f710eb3179b2aa8ab1825a21435e677"
+    },
+    {
+      "path": "src/registration/transform_landmarks.py",
+      "source_sha256": "f0de477ebeaf4fd8e062507991029b8be71acb06abaf6b137deb7f4b5d0af74c"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+data/
+**/build/
+__pycache__/
+*.py[cod]
+*.times.dat
+*.[pP][cC][dD]
+.venv/
+build-classical.log

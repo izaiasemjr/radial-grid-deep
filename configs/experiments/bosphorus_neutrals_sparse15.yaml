@@ -1,0 +1,57 @@
+# Neutral-only classical extraction followed by lossless FPFH feature images.
+id: bosphorus-neutrals-sparse15
+dataset: bosphorus
+
+samples:
+  groups: [neutral]
+
+pipeline:
+  stages: [preprocessing, reference_mask, registration, landmarks, crop, keypoints, feature_extraction, feature_images]
+
+execution:
+  workers: 1
+  fail_fast: false
+
+preprocessing:
+  outlier_removal:
+    radius: 5.0
+    min_points: 10
+  voxel_grid:
+    leaf_size: [2.0, 2.0, 2.0]
+
+registration:
+  target_suffix: N_N_0
+  processing:
+    fields: [x, y, z]
+    partitions: 2
+    icp:
+      transformation_epsilon: 0.001
+      max_iterations: 100
+    occlusion:
+      enabled: false
+      threshold: 8.0
+      penalty: 1
+      restoration_threshold: 1.0
+    debug: false
+
+crop:
+  landmark_index: 13
+  crop_radius: 80.0
+  offset: [0.0, 0.0, 0.0]
+
+keypoints:
+  radial_grids:
+    - [sparse, 15, 11, 11, 6]
+  detectors: []
+
+feature_extraction:
+  variants:
+    sparse_15:
+      keypoint_family: grids
+      keypoint_method: sparse_15_11_11_6
+      normal_radius: 10.0
+      feature_radius: 25.0
+
+feature_images:
+  variant: sparse_15
+  expected_keypoints: 106
