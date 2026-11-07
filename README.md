@@ -12,6 +12,7 @@ validação (58) e `N_N_3` para teste (58). A rede recebe `3 × 106 × 11` e pro
 58 logits de identidade. Foram executadas cinco sementes; cada checkpoint foi
 selecionado pela perda de validação antes de avaliar os testes.
 
+- [Strings e protocolo de busca bibliográfica](docs/busca_literatura/README.md)
 - [Implementação e protocolo de avaliação](docs/cnn_tres_canais.md)
 - [Relatório de resultados](data/results/BOSPHORUS/experiments/bosphorus-neutrals-four-cnn3/REPORT.md)
 - [Gráficos PNG e SVG](data/results/BOSPHORUS/experiments/bosphorus-neutrals-four-cnn3/figures/)
