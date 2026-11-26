@@ -215,7 +215,7 @@ def run(config_path: Path, override: str | None = None, dry_run: bool = False) -
                   "source_sha256": {p.name: file_hash(p) for p in sorted(Path(__file__).parent.glob("*.py"))},
                   "environment": environment, "parameters": sum(p.numel() for p in model.parameters()),
                   "architecture": str(model), "plan": plan,
-                  "limitation": "Inherited CP-ICP uses the shared global mask via target_special, built from the 105 subjects' N_N_0 gallery faces (including 47 excluded classes). It is frozen here, not rebuilt from the 58 selected classes. Closed-set descriptor classification; no claim about unseen identities."}
+                  "limitation": config.get("limitation", "Inherited CP-ICP uses the shared global mask via target_special, built from the 105 subjects' N_N_0 gallery faces (including 47 excluded classes). It is frozen here, not rebuilt from the 58 selected classes. Closed-set descriptor classification; no claim about unseen identities.")}
     write_json(output / "provenance.json", provenance)
     write_json(output / "run.json", {"status": "training", "test_evaluated": False})
     trained = [train_seed(data, config, output, seed, device) for seed in config["training"]["seeds"]]

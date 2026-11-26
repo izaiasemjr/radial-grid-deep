@@ -1,0 +1,24 @@
+{
+  "name": "local-matcher-unseen47-v1",
+  "execution_date": "2026-11-18",
+  "output_root": "data/results/BOSPHORUS/experiments/local-matcher-unseen47-v1",
+  "source_suite": "data/results/BOSPHORUS/experiments/local-matcher-neutrals-v1",
+  "protocol_document": "docs/protocolo_nova_galeria_47.md",
+  "arms": {
+    "registered": "../master-ufc/data/results/BOSPHORUS/experiments/bosphorus-neutrals-occlusions/feature_extraction/sparse_15/descriptors",
+    "unregistered": "../master-ufc/data/results/BOSPHORUS/experiments/bosphorus-neutrals-occlusions-no-registration/feature_extraction/sparse_15/descriptors"
+  },
+  "variants": ["mean_n0", "mean_n1", "utility_n0", "utility_n1", "reliability_n1"],
+  "seeds": [17, 29, 43, 71, 101],
+  "expected_subjects": 47,
+  "expected_common_subjects": 27,
+  "expected_inventory": {"N_N": 67, "O_MOUTH": 47, "O_EYE": 47, "O_HAIR": 28, "O_GLASSES": 47},
+  "expected_probes": {"O_MOUTH": 47, "O_EYE": 47, "O_HAIR": 28, "O_GLASSES": 47},
+  "gallery_acquisition": "N_N_0",
+  "threads": 4,
+  "batch_size": 8,
+  "candidate_block_size": 24,
+  "representative_seed": 17,
+  "bootstrap": {"resamples": 10000, "seed": 20261118, "confidence": 0.95},
+  "scope": "Frozen neural weights trained on 58 identities, enrollment of 47 disjoint identities. Registered preprocessing inherits the global mask from all 105 enrollment neutrals; no claim of entirely identity-independent preprocessing."
+}

@@ -17,6 +17,20 @@ selecionado pela perda de validação antes de avaliar os testes.
 - [Relatório de resultados](data/results/BOSPHORUS/experiments/bosphorus-neutrals-four-cnn3/REPORT.md)
 - [Gráficos PNG e SVG](data/results/BOSPHORUS/experiments/bosphorus-neutrals-four-cnn3/figures/)
 - [Configuração reproduzível](configs/deep_learning/cnn_three_channel.json)
+- [Comparação executada com/sem registro](docs/cnn_tres_canais_sem_registro.md):
+  acurácia média de 94,48% com registro e 75,17% sem registro, nas mesmas faces.
+- [Protocolo: treino neutro e teste sob oclusão](docs/protocolo_oclusoes_neutras.md).
+- [Resultados da avaliação de oclusões](docs/cnn_oclusoes_resultados.md):
+  212 faces ocluídas, acurácia média de 41,60% com registro e 39,43% sem registro,
+  usando os dez checkpoints treinados apenas com neutras.
+- [Plano de rede com seleção local aprendida](docs/plano_rede_selecao_local_oclusoes.md):
+  comparação probe–galeria com pesos por descritor e treino a partir de neutras.
+- [Implementação e resultados N0/N1](docs/rede_selecao_local_resultados.md):
+  60 modelos executados; N0 e N1 completo obtiveram 85,57% e 86,79% nas oclusões
+  com registro. Os controles locais simples também tiveram desempenho forte.
+- [Nova galeria de 47 sujeitos com modelos congelados](docs/resultados_nova_galeria_47.md):
+  169 probes ocluídas; N1 obteve 85,21% com registro e 73,37% sem registro,
+  sem treinamento ou ajuste da normalização nas novas identidades.
 
 O ambiente local `.venv` já está preparado. Para verificar o protocolo:
 

@@ -4,6 +4,9 @@ Implementação e execução realizadas em 29/10/2026. Todo código, ambiente e
 resultado estão em `radial-grid-deep`; `master-ufc` é uma origem de dados
 preservada. A extração clássica não foi reexecutada neste experimento.
 
+Extensões: [comparação executada sem registro](cnn_tres_canais_sem_registro.md)
+e [avaliação executada de oclusões com treino neutro](cnn_oclusoes_resultados.md).
+
 ## Protocolo implementado
 
 O carregador seleciona somente identidades com exatamente as quatro aquisições

@@ -1,0 +1,22 @@
+{
+  "name": "cnn3-neutral-trained-occlusions",
+  "output_root": "data/results/BOSPHORUS/experiments/cnn3-neutral-trained-occlusions",
+  "protocol_document": "docs/protocolo_oclusoes_neutras.md",
+  "seeds": [17, 29, 43, 71, 101],
+  "expected_subjects": 58,
+  "expected_common_subjects": 39,
+  "expected_inventory": {"N_N": 299, "O_MOUTH": 105, "O_EYE": 105, "O_HAIR": 67, "O_GLASSES": 104},
+  "expected_test_counts": {"N_N": 58, "O_MOUTH": 58, "O_EYE": 58, "O_HAIR": 39, "O_GLASSES": 57},
+  "bootstrap": {"resamples": 10000, "seed": 20261107, "confidence": 0.95},
+  "threads": 2,
+  "arms": {
+    "registered": {
+      "checkpoint_root": "data/results/BOSPHORUS/experiments/bosphorus-neutrals-four-cnn3",
+      "descriptor_root": "../master-ufc/data/results/BOSPHORUS/experiments/bosphorus-neutrals-occlusions/feature_extraction/sparse_15/descriptors"
+    },
+    "unregistered": {
+      "checkpoint_root": "data/results/BOSPHORUS/experiments/bosphorus-neutrals-four-cnn3-no-registration",
+      "descriptor_root": "../master-ufc/data/results/BOSPHORUS/experiments/bosphorus-neutrals-occlusions-no-registration/feature_extraction/sparse_15/descriptors"
+    }
+  }
+}

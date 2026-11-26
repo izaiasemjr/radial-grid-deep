@@ -1,0 +1,32 @@
+{
+  "name": "local-matcher-neutrals-v1",
+  "output_root": "data/results/BOSPHORUS/experiments/local-matcher-neutrals-v1",
+  "source_evaluation": "data/results/BOSPHORUS/experiments/cnn3-neutral-trained-occlusions",
+  "protocol_document": "docs/plano_rede_selecao_local_oclusoes.md",
+  "arms": ["registered", "unregistered"],
+  "variants": ["cnn_n1", "mean_n0", "mean_n1", "utility_n0", "utility_n1", "reliability_n1"],
+  "seeds": [17, 29, 43, 71, 101],
+  "model": {
+    "rejection_cost": 0.5,
+    "temperature": 0.1,
+    "cnn": {"channels": [16, 32], "pooled_shape": [7, 3], "hidden": 64, "dropout": 0.25}
+  },
+  "training": {
+    "epochs": 400, "batch_size": 8, "learning_rate": 0.001, "weight_decay": 0.001,
+    "patience": 60, "min_delta": 0.0001,
+    "scheduler_patience": 15, "scheduler_factor": 0.5, "minimum_learning_rate": 0.00001,
+    "reliability_lambda": 0.5, "threads": 4, "workers": 4, "validation_batch_size": 32
+  },
+  "corruptions": {
+    "training_seed_offset": 42000, "order_seed_offset": 81000,
+    "validation_seed": 2026111601,
+    "training_probabilities": {"clean": 0.5, "disk": 0.35, "independent": 0.15},
+    "fractions": [0.1, 0.25, 0.4], "eta_range": [0.6, 1.0],
+    "validation_kinds": ["disk", "band", "independent"],
+    "mask_is_model_input": false
+  },
+  "classical": {"k_values": [2, 5, 10, 20, 30, 40, 50, 106]},
+  "bootstrap": {"resamples": 10000, "seed": 20261107, "confidence": 0.95},
+  "evaluation": {"batch_size": 8, "candidate_block_size": 29, "representative_seed": 17},
+  "scope": "Known identities; development study on previously observed real occlusions. No retuning after the suite test evaluation."
+}

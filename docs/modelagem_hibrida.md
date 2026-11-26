@@ -8,6 +8,13 @@ FPFH e imagens de atributos. Em 29/10/2026 foi adicionada a CNN de três canais
 com classificação fechada dos 58 sujeitos que possuem quatro neutras. Consulte
 [a implementação e seu protocolo](cnn_tres_canais.md) para execução e avaliação.
 
+Após os [resultados com oclusões](cnn_oclusoes_resultados.md), foi elaborado um
+[plano de seleção local aprendida](plano_rede_selecao_local_oclusoes.md) para
+comparar descritores probe–galeria e reduzir evidências pouco confiáveis sem
+fixar um `k`. A primeira versão N0/N1 foi
+[implementada e avaliada](rede_selecao_local_resultados.md) em 16/11/2026,
+preservando os resultados da CNN original como referência.
+
 Fluxo: nuvem 3D → pré-processamento → registro → recorte → Radial Grid → FPFH
 → matriz/tensor → **CNN e classificador**. O FPFH é fixo; os gradientes
 da rede não retropropagam pela extração clássica.

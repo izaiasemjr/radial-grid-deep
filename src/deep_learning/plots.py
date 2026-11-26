@@ -26,6 +26,7 @@ def read_csv(path):
 
 def generate_plots(output: Path):
     summary = json.loads((output / "summary.json").read_text())
+    provenance = json.loads((output / "provenance.json").read_text())
     classes = list(json.loads((output / "classes.json").read_text()))
     seeds = summary["seeds"]
     reference = summary["representative_seed"]
@@ -146,7 +147,7 @@ def generate_plots(output: Path):
              "- [Confiança e erros](figures/confidence_errors.png)", "",
              "Os mesmos gráficos estão disponíveis em SVG. As tabelas e probabilidades por semente ficam em seed_<n>/.", "",
              "## Limitações", "",
-             "Uma face de teste por pessoa e uma única partição por aquisição; o resultado não mede identidades novas. O CP-ICP herdado usa a máscara global por target_special, construída com N_N_0 dos 105 sujeitos, incluindo 47 classes excluídas desta CNN. Essa máscara é preservada, não reconstruída com os 58 selecionados. As métricas descrevem classificação dos descritores nesse protocolo; não validam generalização para identidades novas.", "",
+             provenance["limitation"], "",
              "A avaliação segue acurácia/F1 de classificação multiclasse. Não usa CMC por galeria nem limiares de verificação biométrica. Consulte docs/cnn_tres_canais.md para arquitetura, métricas e protocolo."]
     (output / "REPORT.md").write_text("\n".join(rows)+"\n", encoding="utf-8")
 
